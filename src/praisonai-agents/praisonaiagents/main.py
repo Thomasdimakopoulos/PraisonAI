@@ -14,8 +14,6 @@ from rich.logging import RichHandler
 from rich.live import Live
 import asyncio
 
-import utils.transport
-import utils.session
 # # Configure root logger
 # logging.basicConfig(level=logging.WARNING)
 
